@@ -1,0 +1,22 @@
+{
+  "name": "workflow-automation-chatgpt-app",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "ChatGPT App — Make.com, Zapier, n8n workflow automation via MCP server",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "tunnel": "ngrok http 8787"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.0.0"
+  }
+}
